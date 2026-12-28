@@ -13,7 +13,7 @@ React Native · Expo · TypeScript · Supabase · C# / ASP.NET
 
 **[UFC Fight Predictor](https://github.com/ArunSherzai/UFCPrediction)** – mit David Vukasovic  
 Web-App, die Kampfausgänge aus über 8.000 historischen UFC-Kämpfen vorhersagt (Sieger, Runde, Methode).  
-Mein Teil: Kämpfervergleich in der Oberfläche und Datenvisualisierung, Rest gemeinsam im Pair Programming.  
+Mein Teil: im Pair Programming Datenaufbereitung, Modelltraining (Logistic Regression & Random Forest) und Evaluation – zusätzlich eigener Schwerpunkt bei Feature-Auswahl/Modellvergleich, Kämpfervergleich in der Oberfläche und Datenvisualisierung.  
 Python · scikit-learn · Streamlit · pandas
 
 ## Erfahrung
